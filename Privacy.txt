@@ -1,0 +1,26 @@
+Gallo GameDay for Microsoft Store
+Privacy policy • December 13, 2026 • AgModz
+
+What runs on your PC
+
+Gallo uses your display layout, window titles and positions, shortcuts, selected artwork and sound controls to arrange broadcasts and show the dock. It reads mouse position and button state to handle dock interactions. To line up stats with a game, it can read the visible scoreboard using Windows text recognition on your PC. It processes these images in memory. It does not save or upload those images. Where supported, it reads the visible controls of broadcast windows to fit video and adjust playback or audio.
+
+Data on this device
+
+Gallo stores settings, pins, favorite teams, source selections, cached match information, window identifiers and diagnostic logs for your Windows account in the app's local data folder. Windows controls access to that folder. The files are not separately encrypted. People with access to your Windows account or administrative access to your PC may be able to read them. Gallo has no creator analytics service. It does not send your desktop or local files to AgModz.
+
+Connections you control
+
+Microsoft handles installation, licensing, updates and Store purchases. Microsoft may provide the developer with Store sales reports and app diagnostics under your Microsoft and Windows settings. AgModz does not request your Microsoft password or card details.
+
+When you use schedules and GameDay, the app requests scores, team information, odds and event schedules from ESPN and Esports Calendar. It can request public broadcast listings from YouTube. Those services receive ordinary network details, including your IP address, the request time and the content requested, which can include dates, leagues, teams or event identifiers.
+
+Broadcasts open in Google Chrome. You sign in directly on provider websites. Chrome and those sites handle cookies, credentials and viewing history under their own settings and policies. Gallo does not ask for your streaming passwords. Opening a pinned website or app also connects you to that service. You can use the dock without starting a broadcast.
+
+Your choices
+
+Use GameDay settings to change sources, scores, sound and alerts. Turn off Dock or remove pins in Customize. You can review settings and logs in the app's LocalState folder under the Packages folder in your Windows account's local app data. Data stays locally until it is replaced or removed. To clear local app data, close GameDay and Dock, then reset or uninstall Gallo GameDay in Windows Settings under Apps. This does not erase browser data, third-party account records or your Microsoft purchase history. Use the controls provided by Chrome, Microsoft and your streaming providers to manage those records.
+
+Questions
+
+Contact AgModz at https://github.com/AGModZ/gallo-releases/issues. Issues are public. Please do not include personal information, licenses, logs or screenshots of accounts.
